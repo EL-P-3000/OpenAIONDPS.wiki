@@ -4,8 +4,9 @@
   
 ツールは次の場所から「OpenAIONDPS.exe」をダウンロードしてください。  
 [最新版](https://github.com/EL-P-3000/OpenAIONDPS/releases/latest)  
-
-
+  
+  
+ツールのメイン画面 (Version 1.0.17)  
 ![Main](wiki/images/OpenAIONDPS-Main.png)
 * メンバー  
 計測したいキャラの名前をフルネームで入力します。  
