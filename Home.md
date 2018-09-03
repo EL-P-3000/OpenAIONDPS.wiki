@@ -6,7 +6,7 @@
 [最新版へのリンク](https://github.com/EL-P-3000/OpenAIONDPS/releases/latest)  
   
   
-ツールのメイン画面 (Version 1.0.17)  
+ツールのメイン画面 (Version 1.0.18)  
 ![Main](wiki/images/OpenAIONDPS-Main.png)
 * メンバー (名前／ジョブ)  
 計測したいキャラの名前をフルネームで入力し、キャラのジョブを選択します。  
