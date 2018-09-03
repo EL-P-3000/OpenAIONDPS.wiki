@@ -1,4 +1,6 @@
 # Open AION DPS
+ツールは次の場所から「OpenAIONDPS.exe」をダウンロードしてください。  
+[最新版](https://github.com/EL-P-3000/OpenAIONDPS/releases/latest)
 
 ![Main](wiki/images/OpenAIONDPS-Main.png)
 * メンバー  
