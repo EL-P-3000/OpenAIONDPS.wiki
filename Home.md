@@ -1,6 +1,7 @@
 # Open AION DPS
 このツールは、日本語版 The Tower of AION のDPSを計測するツールです。  
-このツールを利用するには、日本語版 The Tower of AION の設定を変更して、Chat.logにログを出力する必要があります。  
+このツールを利用するには、日本語版 The Tower of AION の設定を変更して、Chat.logにログを出力する必要があります。
+Chat.logの出力については別のホームページで探して設定してください。  
   
 最新版のツールは次の場所から「OpenAIONDPS.exe」をダウンロードしてください。  
 [最新版へのリンク](https://github.com/EL-P-3000/OpenAIONDPS/releases/latest)  
