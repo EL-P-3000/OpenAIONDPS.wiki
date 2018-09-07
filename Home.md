@@ -12,6 +12,7 @@ RAM: 32GB
 OS: Windows 10 Pro 1803  
   
   
+  
 ツールのメイン画面 (Version 1.0.24)  
 ![Main](wiki/images/OpenAIONDPS-Main.png)
 
