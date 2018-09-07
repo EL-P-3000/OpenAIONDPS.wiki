@@ -13,7 +13,7 @@ OS: Windows 10 Pro 1803
 
 
 ツールのメイン画面 (Version 1.0.24)  
-![Main](wiki/images/OpenAIONDPS-Main.png)
+<img src="Home/images/OpenAIONDPS-Main.png">  
 
 ## 開始
 計測を開始します。  
