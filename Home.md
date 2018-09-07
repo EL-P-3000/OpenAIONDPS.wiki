@@ -7,7 +7,7 @@ Chat.logの出力については別のホームページで探して設定して
 [最新版へのリンク](https://github.com/EL-P-3000/OpenAIONDPS/releases/latest)  
   
   
-ツールのメイン画面 (Version 1.0.23)  
+ツールのメイン画面 (Version 1.0.24)  
 ![Main](wiki/images/OpenAIONDPS-Main.png)
 
 ## 開始
