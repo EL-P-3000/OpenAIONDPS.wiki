@@ -9,7 +9,7 @@ Chat.logの出力については別のホームページで探して設定して
 * 動作確認  
 CPU: Intel Core i7-4770K  
 RAM: 32GB  
-OS: Windows 10 Pro 1803  
+OS: Windows 10 Pro 1803 64bit  
 
 
 ツールのメイン画面 (Version 1.0.24)  
