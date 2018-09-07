@@ -6,6 +6,11 @@ Chat.logの出力については別のホームページで探して設定して
 最新版のツールは次の場所から「OpenAIONDPS.exe」をダウンロードしてください。  
 [最新版へのリンク](https://github.com/EL-P-3000/OpenAIONDPS/releases/latest)  
   
+* 動作確認  
+CPU: Intel Core i7-4770K  
+RAM: 32GB  
+OS: Windows 10 Pro 1803  
+  
   
 ツールのメイン画面 (Version 1.0.24)  
 ![Main](wiki/images/OpenAIONDPS-Main.png)
