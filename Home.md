@@ -14,7 +14,7 @@ OS: Windows 10 Pro 1803 64bit
 **Version 1.0.31 には致命的なバグがあるため、1.0.32以降を利用してください。**  
 **Version 1.0.29 から各種設定はレジストリに保存するため、バージョンアップで設定がクリアされることはなくなりました。**  
 
-ツールのメイン画面 (Version 1.0.30)  
+ツールのメイン画面 (Version 1.0.37)  
 ![Main](wiki/images/OpenAIONDPS-Main.png)
 
 ## 開始
